@@ -4,6 +4,8 @@
 
 [Portfolio](https://saksham-kanojia.vercel.app) · [LinkedIn](https://www.linkedin.com/in/saksham-kanojia-7895b7217) · Delhi, India
 
+![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white) ![Next.js](https://img.shields.io/badge/Next.js-000000?logo=nextdotjs&logoColor=white) ![React](https://img.shields.io/badge/React-20232A?logo=react&logoColor=61DAFB) ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?logo=langchain&logoColor=white) ![OpenAI](https://img.shields.io/badge/OpenAI-412991) ![Claude](https://img.shields.io/badge/Claude-D97757?logo=claude&logoColor=white) ![Qdrant](https://img.shields.io/badge/Qdrant-DC244C?logo=qdrant&logoColor=white) ![n8n](https://img.shields.io/badge/n8n-EA4B71?logo=n8n&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?logo=supabase&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?logo=mongodb&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-232F3E) ![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?logo=googlecloud&logoColor=white)
+
 ---
 
 I'm an AI Automation Engineer at Digital Web Solutions, where I build AI systems that people use every day: an in-house enterprise management system (ERP) used by 500 employees, daily LLM audits that turn client emails, chats and call transcripts into weekly health scores for 250+ clients, and AI voice agents (in progress) for lead-generation and HR-screening calls in Hinglish and English.
@@ -22,6 +24,6 @@ The part I care about is what happens after the demo: retrieval that can cite it
 
 **[Portfolio](https://github.com/sakshamkanojia19/Portfolio-saksham)**: Next.js and Supabase, with short posts, articles, RSS, structured data and llms.txt. [Live](https://saksham-kanojia.vercel.app)
 
-## Stack
+## Voice and AI tooling
 
-Python, TypeScript · FastAPI, Next.js, React · LangChain, Pinecone, Qdrant, n8n, MCP · Pipecat, Whisper, Sarvam, Cartesia · OpenAI, Claude, Groq · AWS, GCP, Supabase
+Pipecat, faster-whisper, Silero VAD, Sarvam, Cartesia, Plivo · Pinecone, MCP · Groq · Cloudflare R2
